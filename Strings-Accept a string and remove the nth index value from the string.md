@@ -16,7 +16,24 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
-
+'''
+def remove(s):
+    n=int(input())
+    a=""
+    for i in range(len(s)):
+        if i==n:
+            continue
+        else:
+            a+=s[i]
+    return a
+print(remove("sample"))
+'''
 ## Output
+'''
+PS C:\Users\acer\Desktop\python_projects\Module-3> & 'C:\Users\acer\AppData\Local\Programs\Python\Python314\python.exe' 'c:\Users\acer\Desktop\python_projects\Module-3\remove_function.py'
+3
+samle
+'''
+<img width="1087" height="81" alt="image" src="https://github.com/user-attachments/assets/b9a4f733-71e2-4629-a9f0-ad76a8827a74" />
 
 ## Result
